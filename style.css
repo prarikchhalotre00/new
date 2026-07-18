@@ -1,0 +1,235 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family :Arial, Helvetica, sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+}
+.headline{
+    cursor: pointer;
+}
+.ay{
+    font-size: large;
+}
+.ch{
+    font-size: small;
+    font-weight: 100;
+    color: #64594f;
+}
+.btn{
+    display: flex;
+    justify-content: space-between;
+    width: 70vh;
+}
+.btn1{
+    padding: 8px;
+    border-radius: 9px;
+    border: none;
+    font-size: 11px;
+    background: none;
+    cursor: pointer;
+}
+.btn1:hover{
+    background-color: rgb(247, 232, 214);
+}
+.btn2{
+    padding: 5px 20px;
+    border-radius: 9px;
+    background-color:rgb(99, 40, 13);
+    color: white;
+    border: none;
+    font-size: small;
+    cursor: pointer;
+}
+.btn2:hover{
+    background-color: rgb(136, 81, 56);
+}
+
+.master{
+    justify-content: space-evenly;
+    background: url(./img.avif);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    color: #64594f;
+}
+.pe{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 80%;
+    width: 50%;
+    padding: 20vh 5vh;
+    font-size: xx-large;
+}
+.ex{
+    font-size: large;
+    padding-top: 10px;
+}
+.btn-two{
+    height: 40%;
+    padding-left: 5vh;
+}
+.btn-two-1{
+    padding:  8px 23px;
+    border-radius: 10px;
+    font-size: 12px;
+    border: none;
+    background-color: rgba(99, 40, 13, 0.685);
+    color: white;
+    cursor: pointer;
+}
+.btn-two-1:hover{
+    background-color: rgba(99, 40, 13, 0.555);
+}
+.btn-two-2{
+    padding:  8px 23px;
+    border-radius: 10px;
+    font-size: 12px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.669);
+    cursor: pointer;
+}
+.btn-two-2:hover{
+    border: 1px solid black;
+    color: rgba(99, 40, 13, 0.685);
+}
+
+.main{
+    height: 115vh;
+    background-color:rgb(249, 243, 235) ;
+}
+.main-one{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: small;
+    padding: 10vh ;
+}
+.dis{
+    color: #64594f;
+    padding-top: 10px;
+}
+.main-2btn{
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: smaller;
+    border: none;
+    background: rgb(99, 40, 13);
+    color: white;
+    cursor: pointer;
+}
+.main-2btn:hover{
+    background-color: rgb(136, 81, 56);
+}
+.main-two{
+    display: flex;
+    justify-content: space-evenly;
+}
+.box1{
+    padding-top: 40vh;
+    background: url(./img1.jpeg);
+    height: 40vh;
+    width: 28%;
+    background-position: center;
+    background-size: cover;
+}
+.box2{
+    padding-top: 40vh;
+    background: url(./img2.jpeg);
+    height: 40vh;
+    width: 28%;
+    background-position: center;
+    background-size: cover;
+}
+.box3{
+    padding-top: 40vh;
+    background: url(./img3.jpeg);
+    height: 40vh;
+    width: 28%;
+    background-position: center;
+    background-size: cover;
+}
+.sp{
+    font-size: medium;
+    padding-top: 15px;
+}
+.co{
+    font-size: small;
+    padding-top: 15px;
+}
+.price{
+    padding-top: 15px;
+}
+.box-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    font-size: 12px;
+    height: 25px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(99, 40, 13);
+    color: white;
+    cursor: pointer;
+    margin: 15px 0 0 30px;
+}
+.box-btn:hover{
+    background-color: rgb(136, 81, 56);
+}
+.master-two{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url(./img4.jpeg);
+    color: white;
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-left: 10vh;
+}
+.yo{
+    padding: 20px 0 20px 0;
+}
+.master-two-btn{
+    font-size: 12px;
+    width: 13%;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(249, 243, 235, 0.883);
+    color:#64594f ;
+    cursor: pointer;
+}
+.master-two-btn:hover{
+    background-color: rgba(249, 243, 235, 0.611);
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 20vh;
+    background-color: rgb(249, 243, 235) ;
+}
+.last{
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+}
+a{
+    text-decoration: none;
+    color: #64594f;
+    font-size: small;
+}
+
